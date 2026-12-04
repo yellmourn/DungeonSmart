@@ -1,0 +1,8 @@
+<Bindings>
+	<Binding name="DUNGEONSMART_TOGGLE" header="DUNGEONSMART" category="ADDONS" default="SHIFT-J">
+		DungeonSmart_ToggleBinding("dungeon")
+	</Binding>
+	<Binding name="DUNGEONSMART_TOGGLE_RAIDS" category="ADDONS">
+		DungeonSmart_ToggleBinding("raid")
+	</Binding>
+</Bindings>

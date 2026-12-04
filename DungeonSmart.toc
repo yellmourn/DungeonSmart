@@ -1,0 +1,55 @@
+## Interface: 16001
+## Title: DungeonSmart
+## Notes: A recreation of the retail Adventure Guide dungeon and raid journal for WoW: Forever.
+## Notes-deDE: Ein Nachbau des Retail-Dungeon- und Schlachtzugskompendiums für WoW: Forever.
+## Notes-esES: Una recreación del diario de mazmorras y bandas de Retail para WoW: Forever.
+## Notes-esMX: Una recreación del diario de calabozos y bandas de Retail para WoW: Forever.
+## Notes-frFR: Une reconstitution du journal des donjons et des raids de Retail pour WoW: Forever.
+## Notes-itIT: Una ricreazione del diario delle spedizioni e delle incursioni di Retail per WoW: Forever.
+## Notes-ptBR: Uma recriação do diário de masmorras e raides do Retail para WoW: Forever.
+## Notes-ruRU: Воссоздание журнала подземелий и рейдов из Retail для WoW: Forever.
+## Notes-zhCN: 为WoW: Forever重现正式服的地下城与团队副本手册。
+## Notes-zhTW: 為WoW: Forever重現正式服的地城與團隊副本導覽手冊。
+## Notes-koKR: WoW: Forever를 위해 정식 서버의 던전 및 공격대 도감을 재현합니다.
+## Author: Yellmourn
+## Version: 1.60.1f
+## IconTexture: Interface\EncounterJournal\UI-EJ-PortraitIcon
+## SavedVariables: DungeonSmartDB
+## OptionalDeps: LibDBIcon-1.0, LibDataBroker-1.1
+## X-Category: Map
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.xml
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\lib.xml
+
+Core\Registry.lua
+Locales\Locales.lua
+Locales\Text_deDE.lua
+Locales\Text_esES.lua
+Locales\Text_frFR.lua
+Locales\Text_itIT.lua
+Locales\Text_ptBR.lua
+Locales\Text_ruRU.lua
+Locales\Text_zhCN.lua
+Locales\Text_zhTW.lua
+Locales\Text_koKR.lua
+Core\Journal.lua
+Data\Dungeons.lua
+Data\Portraits.lua
+Data\Maps.lua
+Data\Abilities.lua
+Data\Journal.lua
+Data\Raids.lua
+Data\RaidMaps.lua
+Data\RaidAbilities.lua
+Data\RaidJournal.lua
+Locales\RaidText_deDE.lua
+Locales\RaidText_esES.lua
+Locales\RaidText_frFR.lua
+Locales\RaidText_itIT.lua
+Locales\RaidText_ptBR.lua
+Locales\RaidText_ruRU.lua
+Locales\RaidText_zhCN.lua
+Locales\RaidText_zhTW.lua
+Locales\RaidText_koKR.lua
