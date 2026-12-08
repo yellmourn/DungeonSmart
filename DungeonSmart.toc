@@ -1,22 +1,23 @@
 ## Interface: 16001
 ## Title: DungeonSmart
-## Notes: A recreation of the retail Adventure Guide dungeon and raid journal for WoW: Forever.
-## Notes-deDE: Ein Nachbau des Retail-Dungeon- und Schlachtzugskompendiums für WoW: Forever.
-## Notes-esES: Una recreación del diario de mazmorras y bandas de Retail para WoW: Forever.
-## Notes-esMX: Una recreación del diario de calabozos y bandas de Retail para WoW: Forever.
-## Notes-frFR: Une reconstitution du journal des donjons et des raids de Retail pour WoW: Forever.
-## Notes-itIT: Una ricreazione del diario delle spedizioni e delle incursioni di Retail per WoW: Forever.
-## Notes-ptBR: Uma recriação do diário de masmorras e raides do Retail para WoW: Forever.
-## Notes-ruRU: Воссоздание журнала подземелий и рейдов из Retail для WoW: Forever.
-## Notes-zhCN: 为WoW: Forever重现正式服的地下城与团队副本手册。
-## Notes-zhTW: 為WoW: Forever重現正式服的地城與團隊副本導覽手冊。
-## Notes-koKR: WoW: Forever를 위해 정식 서버의 던전 및 공격대 도감을 재현합니다.
+## Notes: Retail-style dungeon and raid journal for WoW: Forever.
+## Notes-deDE: Dungeon- und Schlachtzugskompendium im Retail-Stil für WoW: Forever.
+## Notes-esES: Diario de mazmorras y bandas al estilo Retail para WoW: Forever.
+## Notes-esMX: Diario de calabozos y bandas al estilo Retail para WoW: Forever.
+## Notes-frFR: Journal des donjons et raids façon Retail pour WoW: Forever.
+## Notes-itIT: Diario di spedizioni e incursioni stile Retail per WoW: Forever.
+## Notes-ptBR: Diário de masmorras e raides no estilo Retail para WoW: Forever.
+## Notes-ruRU: Журнал подземелий и рейдов в стиле Retail для WoW: Forever.
+## Notes-zhCN: WoW: Forever的正式服风格地下城与团队副本手册。
+## Notes-zhTW: WoW: Forever的正式服風格地城與團隊副本導覽手冊。
+## Notes-koKR: WoW: Forever용 정식 서버 스타일 던전 및 공격대 도감.
 ## Author: Yellmourn
-## Version: 1.60.1f
+## Version: 1.60.1g
 ## IconTexture: Interface\EncounterJournal\UI-EJ-PortraitIcon
 ## SavedVariables: DungeonSmartDB
 ## OptionalDeps: LibDBIcon-1.0, LibDataBroker-1.1
-## X-Category: Map
+## Category: Smart Addons
+## X-Category: Smart Addons
 
 Libs\LibStub\LibStub.lua
 Libs\CallbackHandler-1.0\CallbackHandler-1.0.xml

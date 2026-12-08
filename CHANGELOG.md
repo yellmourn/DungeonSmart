@@ -1,5 +1,14 @@
 # DungeonSmart Changelog
 
+## 1.60.1g
+
+### Changed
+
+- Boss drop chances updated to Wowhead's current WoW: Forever numbers.
+- Added missing boss drops, such as Ribbly's Quiver, Ysera's Tear and Embrace of the Lycan's correct
+  source (Ruuzlu); removed drops that no longer come from their bosses.
+- New addon list description and the "Smart Addons" category.
+
 ## 1.60.1f
 
 ### Changed
