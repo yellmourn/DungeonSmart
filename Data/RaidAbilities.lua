@@ -38,27 +38,30 @@ A.BarrowDeeps["Chillhowl"] = {
     { 1302623, "Rime Slam", nil, "Frost damage to the current target. Each hit adds a stack of Bitter Cold, increasing damage taken from Rime Slam by 2% for the rest of the fight." },
 }
 A.BarrowDeeps["Well of Sorrow"] = {
-    { 1311134, "Power Overwhelming", nil, "Three random players are struck with damage that stacks over time. Cast about every 30 seconds." },
-    { 1293569, "Merciless Flood", nil, "The Well floods the area, damaging the whole raid." },
-    { 1293400, "Summon Tears", nil, "Corrupted Tears rise from the Well about every 40 seconds. Killing one seems to clear Power Overwhelming from a player." },
-    { 1293599, "Hydraulic Press", nil, "A heavy blow against the current tank." },
-    { 1293604, "Violent Swell", nil, "Once 4 to 7 players have died, the Well begins to swell violently." },
+    { 1311134, "Power Overwhelming", nil, "Three random players gain a stacking effect: their spells cost no mana, rage or energy and they gain 3% haste per stack, but they also pulse growing damage to everyone within 8 yards. Cast about every 30 seconds." },
+    { 1293569, "Merciless Flood", nil, "The Well floods the area, dealing heavy Frost damage to the whole raid." },
+    { 1293400, "Summon Tears", nil, "Three Corrupted Tears rise from the Well about every 40 seconds. Each leaves a green puddle when it dies; a player with Power Overwhelming who steps in it loses all their stacks." },
+    { 1293599, "Hydraulic Press", nil, "An instant, heavy Frost blow against the current tank." },
+    { 1293604, "Violent Swell", nil, "If no one is in melee range of the Well, it casts Violent Swell about 4 times a second, dealing heavy damage to all players. Keep someone in melee range at all times." },
 }
 
 A.BarrowDeeps["Khalith the Dreadspinner"] = {
     { 0, "Khalith the Dreadspinner", nil, "Fixates on players and chases them.", 0, 259902 },
-    { 1308207, "Fixate", nil, "Khalith fixates on a player and chases them.", 1 },
+    { 1308207, "Fixate", nil, "Khalith fixates on a random player for 20 seconds and chases them. If she reaches them, she casts Coiled Gallows. A new target is chosen about 1 second after each Fixate ends.", 1 },
+    { 1308194, "Coiled Gallows", nil, "Khalith encases the player she reaches in a cocoon that incapacitates them. Break them out quickly.", 1 },
+    { 1311115, "Enrage", nil, "If Broodweaver Arrax dies first, Khalith enrages, gaining 500% attack speed.", 1 },
     { 0, "Broodweaver Arrax", nil, "Khalith's broodweaver. It attacks its target and poisons the raid.", 0, 271308 },
     { 1292327, "Dreadful Pierce", nil, "Deals heavy Physical damage to the primary target.", 1 },
-    { 1292328, "Ruinous Blight", nil, "Inflicts Nature damage to all players and leaves a poison that deals Nature damage every 3 seconds.", 1 },
+    { 1292328, "Ruinous Blight", nil, "Inflicts Nature damage to all players and leaves a poison that deals Nature damage every 3 seconds. The poison can be dispelled.", 1 },
+    { 26662, "Berserk", nil, "If Khalith dies first, Arrax goes berserk, gaining 150% attack speed.", 1 },
 }
 
 A.BarrowDeeps["Amethrax"] = {
-    { 1304518, "Amethyst Attunement", nil, "Amethrax attunes to nearby amethyst crystals." },
-    { 1305127, "Amethyst Expulsion", nil, "Amethrax releases its stored amethyst energy." },
-    { 1305867, "Geode Pulse", nil, "An initial blast of Arcane damage, followed by Arcane damage every second." },
-    { 1322304, "Crystal Breaker", nil, "A massive crystalline punch that deals heavy Physical damage in a cone and knocks back all targets struck." },
-    { 1306262, "Unstable Amethyst", nil, "Inflicts Arcane damage every second." },
+    { 1304518, "Amethyst Attunement", nil, "Amethrax draws in the small amethyst crystals around the room, forming a large Unstable Amethyst." },
+    { 1305127, "Amethyst Expulsion", nil, "Small amethysts burst out of Amethrax and fill the room, forming a large Unstable Amethyst." },
+    { 1305867, "Geode Pulse", nil, "Cast twice in a row. An initial blast of Arcane damage to all players, followed by Arcane damage over 5 seconds." },
+    { 1322304, "Crystal Breaker", nil, "A massive crystalline punch that deals heavy Physical damage in a cone, knocks back all targets struck and resets the tank's threat. Each hit adds Jagged Wounds, increasing damage taken from Crystal Breaker by 50% for 20 seconds." },
+    { 1306262, "Unstable Amethyst", nil, "Deals heavy Arcane damage every second to nearby players. Move the raid clockwise around the room to stay clear of each new one." },
 }
 
 A.BarrowDeeps["Elder Tangleclaw"] = {
@@ -94,18 +97,18 @@ A.HyjalSummit["Ancient of Decay"] = {
 }
 A.HyjalSummit["Time-Lost Battalion"] = {
     { 0, "Basaltus", nil, "Throws boulders and shakes the ground.", 0, 250080 },
-    { 1291080, "Boulder Toss", nil, "Hurls a boulder that damages and launches players backward.", 1 },
+    { 1291080, "Boulder Toss", nil, "Hurls a boulder in the direction Basaltus faces, dealing massive damage to anyone in its path.", 1 },
     { 1291107, "Avalanche Wave", nil, "Basaltus stomps the ground, damaging all players and launching them into the air.", 1 },
-    { 1313152, "Curse of the Mountain", nil, "Inflicts Shadow damage every 2 seconds and roots the target in place.", 1 },
+    { 1313152, "Curse of the Mountain", nil, "Roots a player for 10 seconds and inflicts Shadow damage every 2 seconds. It usually comes right before Boulder Toss, so remove the curse quickly.", 1 },
     { 0, "Vaelorian", nil, "Transforms into a demon and brands players with fel fire.", 0, 250081 },
-    { 1291019, "Metamorphosis", nil, "Vaelorian transforms into a powerful demon, infusing his attacks with chaotic fel energy.", 1 },
-    { 1290793, "Chaos Brand", nil, "Brands a player with Fire damage every second, leaving patches of fel fire in their wake.", 1 },
-    { 1290729, "Fel Kindling", nil, "Engulfs nearby enemies in flame and applies Fel Kindling to random players.", 1 },
-    { 1294592, "Chaotic Attack", nil, "A barrage of chaotic missiles that hits random players.", 1 },
+    { 1291019, "Metamorphosis", nil, "Vaelorian becomes a demon for 10 seconds and casts Chaotic Attack at random players. When it ends his threat is wiped, so taunt him back.", 1 },
+    { 1290793, "Chaos Brand", nil, "Brands the tank with Fire damage every second for 8 seconds, leaving patches of fel fire wherever they stand. Keep moving while it lasts.", 1 },
+    { 1290729, "Fel Kindling", nil, "Engulfs 4 players in flame, damaging them and everyone near them. It is a Magic effect, so dispel it quickly.", 1 },
+    { 1294592, "Chaotic Attack", nil, "A barrage of chaotic missiles that hits random players and everyone within 10 yards of them. Stay spread.", 1 },
     { 0, "Astraea", nil, "Shields herself and calls Arcane Blooms.", 0, 261790 },
-    { 1291146, "Phasic Rend", nil, "Slashes through the target's phase, dealing Arcane damage and building unstable energy.", 1 },
-    { 1291148, "Prismatic Aegis", nil, "Astraea shields herself.", 1 },
-    { 1313321, "Arcane Bloom", nil, "Arcane Blooms deal Arcane damage every second to players nearby.", 1 },
+    { 1291146, "Phasic Rend", nil, "Arcane damage over time on the tank. When it ends, it deals Arcane damage to the whole raid. Stacks.", 1 },
+    { 1291148, "Prismatic Aegis", nil, "Astraea shields herself with a large absorb shield that deals Arcane damage to the whole raid every few seconds until it is broken. Avoid the arcane orbs that appear.", 1 },
+    { 1313321, "Arcane Bloom", nil, "Deals Arcane damage to a player until it is dispelled or runs out, then explodes, damaging nearby players. Move away from the raid before it is dispelled.", 1 },
 }
 A.HyjalSummit["Sylvestris Dusksong"] = {
     { 0, "Sylvestris Dusksong", nil, "Fires arrows at the raid from range.", 0, 257638 },

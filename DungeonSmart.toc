@@ -12,7 +12,7 @@
 ## Notes-zhTW: WoW: Forever的正式服風格地城與團隊副本導覽手冊。
 ## Notes-koKR: WoW: Forever용 정식 서버 스타일 던전 및 공격대 도감.
 ## Author: Yellmourn
-## Version: 1.60.1h
+## Version: 1.60.1i
 ## IconTexture: Interface\EncounterJournal\UI-EJ-PortraitIcon
 ## SavedVariables: DungeonSmartDB
 ## OptionalDeps: LibDBIcon-1.0, LibDataBroker-1.1

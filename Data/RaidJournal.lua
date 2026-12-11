@@ -106,19 +106,19 @@ J.BarrowDeeps["Chillhowl"] = {
     },
 }
 J.BarrowDeeps["Well of Sorrow"] = {
-    overview = "The Well of Sorrow strikes three players with " .. POWER .. " about every 30 seconds, floods the raid with " .. FLOOD .. " and calls up Corrupted Tears with " .. TEARS .. " about every 40 seconds. Killing a Corrupted Tear seems to clear " .. POWER .. " from one player.",
+    overview = "The Well of Sorrow strikes three players with " .. POWER .. " about every 30 seconds, floods the raid with " .. FLOOD .. " and calls up Corrupted Tears with " .. TEARS .. " about every 40 seconds. Each Corrupted Tear leaves a puddle when it dies that clears " .. POWER .. " from a player who steps in it. The Well enrages after 4 minutes.",
     roles = {
         tank = { PRESS .. " hits you hard every 15 to 23 seconds." },
         healer = { "Heal the three players struck by " .. POWER .. "; its damage stacks.", "Prepare for " .. FLOOD .. ", which damages the whole raid." },
-        dps = { "Kill the Corrupted Tears quickly when " .. TEARS .. " brings them in.", "Keep everyone alive: after 4 to 7 deaths the Well begins " .. SWELL .. "." },
+        dps = { "Kill the Corrupted Tears quickly when " .. TEARS .. " brings them in.", "Keep at least one player in melee range of the Well at all times, or it casts Violent Swell.", "Spread at least 8 yards apart and use Power Overwhelming's free, faster spells for as long as the healers can keep up." },
     },
     overviewTree = {
-        { 1, "Well of Sorrow", "Kill the Corrupted Tears quickly; each one may clear Power Overwhelming from a player.", 0, 0, nil, nil, 144287 },
-        { 2, "Power Overwhelming", "Three random players are struck with damage that stacks over time. Cast about every 30 seconds.", 1, 4, 1311134, nil, nil },
-        { 2, "Merciless Flood", "The Well floods the area, damaging the whole raid.", 1, 4, 1293569, nil, nil },
-        { 2, "Summon Tears", "Corrupted Tears rise from the Well about every 40 seconds. Killing one seems to clear Power Overwhelming from a player.", 1, 2, 1293400, nil, nil },
-        { 2, "Hydraulic Press", "A heavy blow against the current tank.", 1, 1, 1293599, nil, nil },
-        { 2, "Violent Swell", "Once 4 to 7 players have died, the Well begins to swell violently.", 1, 16, 1293604, nil, nil },
+        { 1, "Well of Sorrow", "Kill the Corrupted Tears apart from each other so their puddles don't overlap. The Well enrages after 4 minutes.", 0, 0, nil, nil, 144287 },
+        { 2, "Power Overwhelming", "Three random players gain a stacking effect: their spells cost no mana, rage or energy and they gain 3% haste per stack, but they also pulse growing damage to everyone within 8 yards. Cast about every 30 seconds.", 1, 4, 1311134, nil, nil },
+        { 2, "Merciless Flood", "The Well floods the area, dealing heavy Frost damage to the whole raid.", 1, 4, 1293569, nil, nil },
+        { 2, "Summon Tears", "Three Corrupted Tears rise from the Well about every 40 seconds. Each leaves a green puddle when it dies; a player with Power Overwhelming who steps in it loses all their stacks.", 1, 2, 1293400, nil, nil },
+        { 2, "Hydraulic Press", "An instant, heavy Frost blow against the current tank.", 1, 1, 1293599, nil, nil },
+        { 2, "Violent Swell", "If no one is in melee range of the Well, it casts Violent Swell about 4 times a second, dealing heavy damage to all players. Keep someone in melee range at all times.", 1, 16, 1293604, nil, nil },
     },
 }
 
@@ -227,32 +227,35 @@ J.BarrowDeeps["Khalith the Dreadspinner"] = {
     overview = "Khalith fights alongside Broodweaver Arrax. Arrax strikes its target with " .. LK.PIERCE .. " and spreads " .. LK.BLIGHT .. " across the whole raid, while Khalith fixates on players with " .. LK.FIXK .. " and chases them.",
     roles = {
         tank = { "Arrax's " .. LK.PIERCE .. " hits its target very hard." },
-        healer = { LK.BLIGHT .. " damages the whole raid and leaves a lingering poison. It is the largest source of damage in the fight." },
-        dps = { "If Khalith fixates on you with " .. LK.FIXK .. ", keep moving away from it." },
+        healer = { LK.BLIGHT .. " damages the whole raid and leaves a lingering poison. It is the largest source of damage in the fight.", "Dispel the poison from Ruinous Blight, starting with the players lowest on health." },
+        dps = { "If Khalith fixates on you with " .. LK.FIXK .. ", keep moving away from it.", "Kill both bosses at the same time, or Arrax first. Keep Khalith slowed and close to Arrax so both can be cleaved." },
     },
     overviewTree = {
         { 1, "Khalith the Dreadspinner", "Fixates on players and chases them.", 0, 0, nil, nil, 144154 },
-        { 2, "Fixate", "Khalith fixates on a player and chases them.", 1, 2, 1308207, nil, nil },
+        { 2, "Fixate", "Khalith fixates on a random player for 20 seconds and chases them. If she reaches them, she casts Coiled Gallows. A new target is chosen about 1 second after each Fixate ends.", 1, 2, 1308207, nil, nil },
+        { 2, "Coiled Gallows", "Khalith encases the player she reaches in a cocoon that incapacitates them. Break them out quickly.", 1, 2, 1308194, nil, nil },
+        { 2, "Enrage", "If Broodweaver Arrax dies first, Khalith enrages, gaining 500% attack speed.", 1, 16, 1311115, nil, nil },
         { 1, "Broodweaver Arrax", "Khalith's broodweaver. It attacks its target and poisons the raid.", 0, 0, nil, nil, 146609 },
         { 2, "Dreadful Pierce", "Deals heavy Physical damage to the primary target.", 1, 1, 1292327, nil, nil },
-        { 2, "Ruinous Blight", "Inflicts Nature damage to all players and leaves a poison that deals Nature damage every 3 seconds.", 1, 4, 1292328, nil, nil },
+        { 2, "Ruinous Blight", "Inflicts Nature damage to all players and leaves a poison that deals Nature damage every 3 seconds. The poison can be dispelled.", 1, 4, 1292328, nil, nil },
+        { 2, "Berserk", "If Khalith dies first, Arrax goes berserk, gaining 150% attack speed.", 1, 16, 26662, nil, nil },
     },
 }
 J.BarrowDeeps = J.BarrowDeeps or {}
 J.BarrowDeeps["Amethrax"] = {
     overview = "Amethrax attunes to nearby amethyst crystals with " .. LK.ATTUNE .. " and later releases the stored energy with " .. LK.EXPULSION .. ". " .. LK.PULSE .. " blasts the raid and keeps burning, and " .. LK.BREAKER .. " punches a cone in front of Amethrax, knocking back everyone struck.",
     roles = {
-        tank = { "Keep Amethrax facing away from the raid. " .. LK.BREAKER .. " hits a cone and knocks back everyone in it." },
+        tank = { "Keep Amethrax facing away from the raid. " .. LK.BREAKER .. " hits a cone and knocks back everyone in it.", "Tank Amethrax against the wall. Swap tanks after the first Crystal Breaker; because it resets threat, the other tank must taunt right away." },
         healer = { LK.PULSE .. " deals an initial blast and then damage over time to the raid. Watch for " .. LK.UNSTABLE .. " on players too." },
         dps = { "Never stand in front of Amethrax, where " .. LK.BREAKER .. " lands." },
     },
     overviewTree = {
-        { 1, "Amethrax", "Amethrax is a crystalline giant of the Barrow Deeps that draws its power from the amethyst crystals around it.", 0, 0, nil, nil, 144670 },
-        { 2, "Amethyst Attunement", "Amethrax attunes to nearby amethyst crystals.", 1, 0, 1304518, nil, nil },
-        { 2, "Amethyst Expulsion", "Amethrax releases its stored amethyst energy.", 1, 16, 1305127, nil, nil },
-        { 2, "Geode Pulse", "An initial blast of Arcane damage, followed by Arcane damage every second.", 1, 4, 1305867, nil, nil },
-        { 2, "Crystal Breaker", "A massive crystalline punch that deals heavy Physical damage in a cone and knocks back all targets struck.", 1, 1, 1322304, nil, nil },
-        { 2, "Unstable Amethyst", "Inflicts Arcane damage every second.", 1, 0, 1306262, nil, nil },
+        { 1, "Amethrax", "Amethrax repeats a set cycle: Geode Pulse twice, Amethyst Attunement, Crystal Breaker three times, then Amethyst Expulsion.", 0, 0, nil, nil, 144670 },
+        { 2, "Amethyst Attunement", "Amethrax draws in the small amethyst crystals around the room, forming a large Unstable Amethyst.", 1, 0, 1304518, nil, nil },
+        { 2, "Amethyst Expulsion", "Small amethysts burst out of Amethrax and fill the room, forming a large Unstable Amethyst.", 1, 16, 1305127, nil, nil },
+        { 2, "Geode Pulse", "Cast twice in a row. An initial blast of Arcane damage to all players, followed by Arcane damage over 5 seconds.", 1, 4, 1305867, nil, nil },
+        { 2, "Crystal Breaker", "A massive crystalline punch that deals heavy Physical damage in a cone, knocks back all targets struck and resets the tank's threat. Each hit adds Jagged Wounds, increasing damage taken from Crystal Breaker by 50% for 20 seconds.", 1, 1, 1322304, nil, nil },
+        { 2, "Unstable Amethyst", "Deals heavy Arcane damage every second to nearby players. Move the raid clockwise around the room to stay clear of each new one.", 1, 0, 1306262, nil, nil },
     },
 }
 J.BarrowDeeps = J.BarrowDeeps or {}
@@ -320,24 +323,26 @@ J.HyjalSummit = J.HyjalSummit or {}
 J.HyjalSummit["Time-Lost Battalion"] = {
     overview = "Three commanders fight together with waves of time-lost soldiers. Basaltus throws boulders with " .. LK.BOULDER .. " and launches the raid with " .. LK.AVALANCHE .. ", Vaelorian becomes a demon with " .. LK.META .. " and brands players with " .. LK.CHAOS .. ", and Astraea fills the area with " .. LK.BLOOM .. ".",
     roles = {
-        tank = { "Astraea's " .. LK.REND .. " builds unstable energy on her target, and Basaltus's " .. LK.BOULDER .. " knocks players back." },
-        healer = { LK.AVALANCHE .. " hits the whole raid at once, and " .. LK.CHAOS .. " burns its target every second." },
-        dps = { "Move out of the fel fire left by " .. LK.CHAOS .. " and out of " .. LK.BLOOM .. "." },
+        tank = { "Astraea's " .. LK.REND .. " builds unstable energy on her target, and Basaltus's " .. LK.BOULDER .. " knocks players back.", "Put your strongest tank on Basaltus, who hits the hardest." },
+        healer = { LK.AVALANCHE .. " hits the whole raid at once, and " .. LK.CHAOS .. " burns its target every second.", "Astraea's turn brings the most raid damage. Dispel Fel Kindling and remove Curse of the Mountain quickly." },
+        dps = { "Move out of the fel fire left by " .. LK.CHAOS .. " and out of " .. LK.BLOOM .. ".", "Ignore a commander that has just joined until the previous one reaches 40% health and leaves." },
     },
     overviewTree = {
-        { 1, "Basaltus", "Throws boulders and shakes the ground.", 0, 0, nil, nil, 136166 },
-        { 2, "Boulder Toss", "Hurls a boulder that damages and launches players backward.", 1, 0, 1291080, nil, nil },
-        { 2, "Avalanche Wave", "Basaltus stomps the ground, damaging all players and launching them into the air.", 1, 4, 1291107, nil, nil },
-        { 2, "Curse of the Mountain", "Inflicts Shadow damage every 2 seconds and roots the target in place.", 1, 0, 1313152, nil, nil },
-        { 1, "Vaelorian", "Transforms into a demon and brands players with fel fire.", 0, 0, nil, nil, 136165 },
-        { 2, "Metamorphosis", "Vaelorian transforms into a powerful demon, infusing his attacks with chaotic fel energy.", 1, 16, 1291019, nil, nil },
-        { 2, "Chaos Brand", "Brands a player with Fire damage every second, leaving patches of fel fire in their wake.", 1, 4, 1290793, nil, nil },
-        { 2, "Fel Kindling", "Engulfs nearby enemies in flame and applies Fel Kindling to random players.", 1, 0, 1290729, nil, nil },
-        { 2, "Chaotic Attack", "A barrage of chaotic missiles that hits random players.", 1, 0, 1294592, nil, nil },
-        { 1, "Astraea", "Shields herself and calls Arcane Blooms.", 0, 0, nil, nil, 142976 },
-        { 2, "Phasic Rend", "Slashes through the target's phase, dealing Arcane damage and building unstable energy.", 1, 1, 1291146, nil, nil },
-        { 2, "Prismatic Aegis", "Astraea shields herself.", 1, 2, 1291148, nil, nil },
-        { 2, "Arcane Bloom", "Arcane Blooms deal Arcane damage every second to players nearby.", 1, 0, 1313321, nil, nil },
+        { 0, "Stage One: The First Rotation", "Vaelorian fights first. When a commander reaches 50% health the next one joins, and at 40% health the first one leaves: Vaelorian, then Basaltus, then Astraea.", 0, 0, nil, nil, nil },
+        { 1, "Vaelorian", "Transforms into a demon and brands players with fel fire.", 1, 0, nil, nil, 136165 },
+        { 2, "Metamorphosis", "Vaelorian becomes a demon for 10 seconds and casts Chaotic Attack at random players. When it ends his threat is wiped, so taunt him back.", 2, 16, 1291019, nil, nil },
+        { 2, "Chaos Brand", "Brands the tank with Fire damage every second for 8 seconds, leaving patches of fel fire wherever they stand. Keep moving while it lasts.", 2, 4, 1290793, nil, nil },
+        { 2, "Fel Kindling", "Engulfs 4 players in flame, damaging them and everyone near them. It is a Magic effect, so dispel it quickly.", 2, 0, 1290729, nil, nil },
+        { 2, "Chaotic Attack", "A barrage of chaotic missiles that hits random players and everyone within 10 yards of them. Stay spread.", 2, 0, 1294592, nil, nil },
+        { 1, "Basaltus", "Throws boulders and shakes the ground.", 1, 0, nil, nil, 136166 },
+        { 2, "Boulder Toss", "Hurls a boulder in the direction Basaltus faces, dealing massive damage to anyone in its path.", 2, 0, 1291080, nil, nil },
+        { 2, "Avalanche Wave", "Basaltus stomps the ground, damaging all players and launching them into the air.", 2, 4, 1291107, nil, nil },
+        { 2, "Curse of the Mountain", "Roots a player for 10 seconds and inflicts Shadow damage every 2 seconds. It usually comes right before Boulder Toss, so remove the curse quickly.", 2, 0, 1313152, nil, nil },
+        { 1, "Astraea", "Shields herself and calls Arcane Blooms.", 1, 0, nil, nil, 142976 },
+        { 2, "Phasic Rend", "Arcane damage over time on the tank. When it ends, it deals Arcane damage to the whole raid. Stacks.", 2, 1, 1291146, nil, nil },
+        { 2, "Prismatic Aegis", "Astraea shields herself with a large absorb shield that deals Arcane damage to the whole raid every few seconds until it is broken. Avoid the arcane orbs that appear.", 2, 2, 1291148, nil, nil },
+        { 2, "Arcane Bloom", "Deals Arcane damage to a player until it is dispelled or runs out, then explodes, damaging nearby players. Move away from the raid before it is dispelled.", 2, 0, 1313321, nil, nil },
+        { 0, "Stage Two: The Second Rotation", "Vaelorian returns when Astraea reaches 50% health, and the rotation repeats. This time each commander calls in the next at 10% health and is defeated at 0%.", 0, 0, nil, nil, nil },
     },
 }
 J.HyjalSummit = J.HyjalSummit or {}

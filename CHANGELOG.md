@@ -1,5 +1,19 @@
 # DungeonSmart Changelog
 
+## 1.60.1i
+
+### Added
+
+- Missing raid loot for Khalith the Dreadspinner, Well of Sorrow, Amethrax and the Time-Lost Battalion.
+- New abilities for Khalith the Dreadspinner: Coiled Gallows, and the Enrage and Berserk that follow when
+  one boss dies first.
+
+### Changed
+
+- Khalith the Dreadspinner, Well of Sorrow, Amethrax and the Time-Lost Battalion have more accurate
+  abilities and tips, based on Method's guides.
+- The Time-Lost Battalion overview is split into stages, with the bosses in fight order.
+
 ## 1.60.1h
 
 ### Added
