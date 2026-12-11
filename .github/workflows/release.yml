@@ -36,7 +36,7 @@ jobs:
         env:
           VERSION: ${{ steps.version.outputs.version }}
         run: |
-          # Checks both tag styles: "1.60.1g" (used so far) and "v1.60.1g".
+          # Also checks the tag without "v", used by releases made before this workflow.
           if gh release view "v$VERSION" >/dev/null 2>&1 || gh release view "$VERSION" >/dev/null 2>&1; then
             echo "A release for $VERSION already exists. Nothing to do."
             echo "exists=true" >> "$GITHUB_OUTPUT"
@@ -80,8 +80,8 @@ jobs:
           case "$VERSION" in
             *alpha*|*beta*) PRERELEASE="--prerelease" ;;
           esac
-          gh release create "$VERSION" "build/DungeonSmart-$VERSION.zip" \
+          gh release create "v$VERSION" "build/DungeonSmart-$VERSION.zip" \
             --target "$GITHUB_SHA" \
-            --title "DungeonSmart $VERSION" \
+            --title "Release $VERSION" \
             --notes-file build/notes.md \
             $PRERELEASE
