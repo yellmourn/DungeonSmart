@@ -1,5 +1,21 @@
 # DungeonSmart Changelog
 
+## 1.60.1h
+
+### Added
+
+- Loot tab filters by class and slot, like Retail. Items are matched to each class by armor, weapon
+  type and stats, and tier tokens only show for the classes that can use them.
+- Boss abilities, stages and loot for The Barrow Deeps and Hyjal Summit, gathered from Warcraft Logs,
+  Deadly Boss Mods, Wowhead and Method.
+- Portraits for the new raid and dungeon bosses, including Chillhowl and Crimson Hammersmith.
+- Every boss in multi-boss fights, such as the Time-Lost Battalion, now shows in the model viewer.
+
+### Changed
+
+- Raid boss overviews are split into stages.
+- Kathris the Haunted is now referred to as "she".
+
 ## 1.60.1g
 
 ### Changed

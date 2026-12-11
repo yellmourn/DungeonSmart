@@ -12,7 +12,7 @@
 ## Notes-zhTW: WoW: Forever的正式服風格地城與團隊副本導覽手冊。
 ## Notes-koKR: WoW: Forever용 정식 서버 스타일 던전 및 공격대 도감.
 ## Author: Yellmourn
-## Version: 1.60.1g
+## Version: 1.60.1h
 ## IconTexture: Interface\EncounterJournal\UI-EJ-PortraitIcon
 ## SavedVariables: DungeonSmartDB
 ## OptionalDeps: LibDBIcon-1.0, LibDataBroker-1.1
@@ -35,6 +35,7 @@ Locales\Text_ruRU.lua
 Locales\Text_zhCN.lua
 Locales\Text_zhTW.lua
 Locales\Text_koKR.lua
+Core\LootFilter.lua
 Core\Journal.lua
 Data\Dungeons.lua
 Data\Portraits.lua
@@ -45,6 +46,7 @@ Data\Raids.lua
 Data\RaidMaps.lua
 Data\RaidAbilities.lua
 Data\RaidJournal.lua
+Data\LootStats.lua
 Locales\RaidText_deDE.lua
 Locales\RaidText_esES.lua
 Locales\RaidText_frFR.lua

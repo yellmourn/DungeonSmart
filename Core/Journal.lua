@@ -58,6 +58,10 @@ local function Build()
         DROP         = "%s%% drop chance",
         DROP_SHORT   = "%s%%",
         UNKNOWN_DROP = "Drop chance unknown",
+        LOOT_ALL_CLASSES = ALL_CLASSES or "All Classes",
+        LOOT_ALL_SLOTS = ALL_INVENTORY_SLOTS or "All Slots",
+        LOOT_OTHER   = OTHER or "Other",
+        LOOT_NONE    = "No loot matches this filter.",
         NO_BOSSES    = "Encounters for this dungeon have not been added yet.",
         PRELIM       = "Encounter information for this dungeon is preliminary and may change.",
         MODEL_HINT   = "Target or mouse over this boss in game to add its model.",
@@ -387,6 +391,8 @@ local function Build()
         scale        = 1,
         sortBy       = "level", -- dungeon list order: "level" or "name"
         fitModels    = true,    -- Model tab: zoom out so the whole model fits
+        lootClass    = "PLAYER", -- Loot tab class filter: "PLAYER", "ALL" or a class
+        lootSlot     = "ALL",    -- Loot tab slot filter
     }
     for k, v in pairs(OPT_DEFAULTS) do
         if db.opt[k] == nil then db.opt[k] = v end
@@ -1701,9 +1707,70 @@ local function Build()
     lootContainer:SetSize(345, 382)
     lootContainer:SetPoint("BOTTOMRIGHT", -5, 1)
     lootContainer:SetFrameLevel(info:GetFrameLevel() + 6)
-    local lootScroll = MakeScroll(lootContainer, 345, 382, 5, -5, 5)
+    local lootScroll = MakeScroll(lootContainer, 345, 350, 5, -5, 5)
     lootScroll:SetPoint("BOTTOMRIGHT", -20, 1)
     lootScroll.child:SetWidth(330)
+
+    -- Retail-style filters above the list: class and slot.
+    local LF = EJ.LootFilter
+    local function LootClass()
+        local c = opt.lootClass
+        if c == "PLAYER" or c == nil then c = LF and LF.PlayerClass() or "ALL" end
+        return c or "ALL"
+    end
+    local function ClassLabel(c)
+        if c == "ALL" then return L.LOOT_ALL_CLASSES end
+        local name = (LOCALIZED_CLASS_NAMES_MALE and LOCALIZED_CLASS_NAMES_MALE[c]) or c
+        local col = RAID_CLASS_COLORS and RAID_CLASS_COLORS[c]
+        if col and col.WrapTextInColorCode then return col:WrapTextInColorCode(name) end
+        return name
+    end
+    local function SlotLabel(sl)
+        if sl == "ALL" then return L.LOOT_ALL_SLOTS end
+        if sl == "OTHER" then return L.LOOT_OTHER end
+        local key = LF and LF.SLOT_LABEL[sl]
+        return (key and _G[key]) or sl
+    end
+    if LF then pcall(function()
+        local cdd = CreateFrame("DropdownButton", nil, lootContainer, "WowStyle1DropdownTemplate")
+        cdd:SetPoint("TOPLEFT", 8, -4)
+        cdd:SetWidth(150)
+        cdd:SetupMenu(function(_, root)
+            local function IsSel(v) return LootClass() == v end
+            local function Set(v)
+                opt.lootClass = (v == (LF.PlayerClass())) and "PLAYER" or v
+                J.RefreshLoot()
+            end
+            root:CreateRadio(L.LOOT_ALL_CLASSES, IsSel, Set, "ALL")
+            if root.CreateDivider then root:CreateDivider() end
+            for _, c in ipairs(LF.CLASSES) do root:CreateRadio(ClassLabel(c), IsSel, Set, c) end
+        end)
+        if cdd.SetSelectionTranslator then
+            cdd:SetSelectionTranslator(function() return ClassLabel(LootClass()) end)
+        end
+        local sdd = CreateFrame("DropdownButton", nil, lootContainer, "WowStyle1DropdownTemplate")
+        sdd:SetPoint("TOPRIGHT", -22, -4)
+        sdd:SetWidth(140)
+        sdd:SetupMenu(function(_, root)
+            local function IsSel(v) return (opt.lootSlot or "ALL") == v end
+            local function Set(v) opt.lootSlot = v; J.RefreshLoot() end
+            root:CreateRadio(L.LOOT_ALL_SLOTS, IsSel, Set, "ALL")
+            if root.CreateDivider then root:CreateDivider() end
+            for _, sl in ipairs(LF.SLOTS) do root:CreateRadio(SlotLabel(sl), IsSel, Set, sl) end
+        end)
+        lootContainer.classFilter, lootContainer.slotFilter = cdd, sdd
+    end) end
+    local lootEmpty = lootContainer:CreateFontString(nil, "OVERLAY", "GameFontBlack")
+    lootEmpty:SetPoint("TOP", lootScroll, "TOP", 0, -30)
+    lootEmpty:SetWidth(280)
+    lootEmpty:SetTextColor(unpack(BROWN))
+    lootEmpty:SetText(L.LOOT_NONE)
+    lootEmpty:Hide()
+    local function LootPasses(e)
+        if not LF then return true end
+        local id = e[6]
+        return LF.ForClass(id, LootClass(), e[1]) and LF.ForSlot(id, opt.lootSlot or "ALL")
+    end
 
     local lootRows = {}
     local pendingItems = {}
@@ -1818,21 +1885,28 @@ local function Build()
                 -- Ring of Law champions, with a "Shared" section for common drops.
                 local lastGroup
                 for _, e in ipairs(state.boss.loot or {}) do
-                    if e[7] and e[7] ~= lastGroup then
-                        lastGroup = e[7]
-                        entries[#entries + 1] = { header = (e[7] == "Shared") and L.SHARED or e[7] }
+                    if LootPasses(e) then
+                        if e[7] and e[7] ~= lastGroup then
+                            lastGroup = e[7]
+                            entries[#entries + 1] = { header = (e[7] == "Shared") and L.SHARED or e[7] }
+                        end
+                        entries[#entries + 1] = { e = e }
                     end
-                    entries[#entries + 1] = { e = e }
                 end
             else
                 for _, boss in ipairs(inst.bosses) do
                     for _, e in ipairs(boss.loot or {}) do
-                        local from = (e[7] and e[7] ~= "Shared") and e[7] or BName(boss)
-                        entries[#entries + 1] = { e = e, boss = from }
+                        if LootPasses(e) then
+                            local from = (e[7] and e[7] ~= "Shared") and e[7] or BName(boss)
+                            entries[#entries + 1] = { e = e, boss = from }
+                        end
                     end
                 end
             end
         end
+        lootEmpty:SetShown(#entries == 0)
+        if lootContainer.classFilter then pcall(lootContainer.classFilter.GenerateMenu, lootContainer.classFilter) end
+        if lootContainer.slotFilter then pcall(lootContainer.slotFilter.GenerateMenu, lootContainer.slotFilter) end
         local y = 0
         local bossView = state.boss ~= nil
         local nRows, nHeaders = 0, 0
