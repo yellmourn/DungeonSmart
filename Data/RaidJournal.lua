@@ -370,18 +370,19 @@ J.HyjalSummit = J.HyjalSummit or {}
 J.HyjalSummit["Old Gloomlurker"] = {
     overview = "Old Gloomlurker damages the whole raid with " .. LK.WAIL .. " and summons Mist-Forgotten Horrors with " .. LK.BESEECH .. ", which afflict players with " .. LK.AGONY .. ". " .. LK.MOURNFUL .. " knocks back the tank and wipes its threat.",
     roles = {
-        tank = { "Drag Old Gloomlurker out of the fog. " .. LK.FOG .. " heals it for 10% of its health every second while it is near. " .. LK.MOURNFUL .. " resets your threat, so be ready to taunt back." },
+        tank = { "Keep Old Gloomlurker away from the Mist-Forgotten Horror: " .. LK.FOG .. " heals the Horror for 10% of its health every second while the boss is near. " .. LK.MOURNFUL .. " resets your threat, so the other tank must taunt right away." },
         healer = { LK.WAIL .. " and " .. LK.AGONY .. " cause most of the raid's damage." },
-        dps = { "Kill the Mist-Forgotten Horrors summoned by " .. LK.BESEECH .. " quickly." },
+        dps = { "Kill the Mist-Forgotten Horrors summoned by " .. LK.BESEECH .. " quickly.", "Use raid markers to call out where each Mist-Forgotten Horror appears, since the mist hides it from far away." },
     },
     overviewTree = {
         { 1, "Old Gloomlurker", "Old Gloomlurker haunts the misty hollows of Hyjal, calling forgotten horrors out of the fog.", 0, 0, nil, nil, 140148 },
-        { 2, "Gruesome Wail", "Inflicts Physical damage to all players within 30 yards.", 1, 4, 1271848, nil, nil },
+        { 2, "Unnerving Mist", "Shrouds all players in mist for the whole fight, so they cannot see anything 23 or more yards away. Mark the edges of the room to find the Horrors.", 1, 0, 1271816, nil, nil },
+        { 2, "Gruesome Wail", "Inflicts Physical damage to all players within 30 yards, about every 20 seconds. Armor reduces it.", 1, 4, 1271848, nil, nil },
         { 2, "Mournful Blow", "Knocks the target back and reduces its threat to zero.", 1, 1, 1306438, nil, nil },
-        { 2, "Beseech the Mists", "Summons a Mist-Forgotten Horror, which pulses Writhing Agony on the raid until it dies. Send a separate group to kill it.", 1, 2, 1315307, nil, nil },
-        { 2, "Renewing Fog", "Heals Old Gloomlurker for 10% of its maximum health every second while it is near the fog.", 1, 16, 1289927, nil, nil },
-        { 1, "Mist-Forgotten Horror", "Summoned from the mists. It afflicts players with Writhing Agony.", 0, 0, nil, nil, nil },
+        { 2, "Beseech the Mists", "About 30 seconds into the fight and every 45 seconds after, summons a Mist-Forgotten Horror somewhere within 50 yards. It pulses Writhing Agony on the raid until it dies. Send a separate group to kill it.", 1, 2, 1315307, nil, nil },
+        { 1, "Mist-Forgotten Horror", "Summoned from the mists. It does not need to be tanked, and it afflicts the raid with Writhing Agony until it is killed.", 0, 0, nil, nil, nil },
         { 2, "Writhing Agony", "Conjures the power of mist, dealing Nature damage every 2 seconds.", 1, 4, 1271868, nil, nil },
+        { 2, "Renewing Fog", "The Mist-Forgotten Horror heals for 10% of its maximum health every second while Old Gloomlurker is near. Keep the boss away from it.", 1, 16, 1289927, nil, nil },
     },
 }
 J.HyjalSummit = J.HyjalSummit or {}
@@ -440,10 +441,10 @@ J.HyjalSummit["Anara Chillwind"] = {
     },
     overviewTree = {
         { 1, "Anara Chillwind", "Anara Chillwind, the Priestess of the Eclipse, wields both the light and the shadow of Elune.", 0, 0, nil, nil, 136065 },
-        { 2, "Lunar Mark", "Arcane damage every second until removed. When removed, it forms a collapsing star that damages and slows players inside it.", 1, 0, 1271351, nil, nil },
+        { 2, "Lunar Mark", "Marks 5 players with Arcane damage every second until removed. When removed, it forms a collapsing star that damages and slows players inside it.", 1, 0, 1271351, nil, nil },
         { 2, "Umbral Mark", "Shadow damage every 3 seconds until removed. When removed, it forms a black hole that pulls players toward its center.", 1, 0, 1271352, nil, nil },
-        { 2, "Singularity", "Creates a singularity at Anara that pulls in nearby players for 15 seconds. Anyone who falls into it is killed instantly.", 1, 16, 1293989, nil, nil },
-        { 2, "Starfall", "Stars fall at random players' locations, dealing heavy Arcane damage within 3 yards of each impact.", 1, 0, 1286114, nil, nil },
+        { 2, "Singularity", "Creates a singularity at Anara that pulls in nearby players for 15 seconds. Anyone who falls into it is killed instantly. Its damage can be resisted.", 1, 16, 1293989, nil, nil },
+        { 2, "Starfall", "Stars fall at random players' locations, dealing heavy Arcane damage within 3 yards of each impact. The damage can be resisted.", 1, 0, 1286114, nil, nil },
         { 2, "Lunar Cascade", "Three stars strike Anara's location, damaging all players and knocking them back.", 1, 4, 1288388, nil, nil },
         { 2, "Lunar Fire", "Arcane damage over time. When it expires, it damages everyone within 20 yards.", 1, 4, 1270650, nil, nil },
         { 2, "Umbral Fire", "Shadow damage over time. When it expires, it damages everyone within 20 yards.", 1, 4, 1270651, nil, nil },

@@ -123,11 +123,12 @@ A.HyjalSummit["Sylvestris Dusksong"] = {
     { 1272982, "Rupture", nil, "Causes the target to bleed every second for 10 seconds.", 1 },
 }
 A.HyjalSummit["Old Gloomlurker"] = {
-    { 1271848, "Gruesome Wail", nil, "Inflicts Physical damage to all players within 30 yards." },
+    { 1271816, "Unnerving Mist", nil, "Shrouds all players in mist for the whole fight, so they cannot see anything 23 or more yards away. Mark the edges of the room to find the Horrors." },
+    { 1271848, "Gruesome Wail", nil, "Inflicts Physical damage to all players within 30 yards, about every 20 seconds. Armor reduces it." },
     { 1306438, "Mournful Blow", nil, "Knocks the target back and reduces its threat to zero." },
-    { 1315307, "Beseech the Mists", nil, "Summons a Mist-Forgotten Horror, which pulses Writhing Agony on the raid until it dies. Send a separate group to kill it." },
-    { 1289927, "Renewing Fog", nil, "Heals Old Gloomlurker for 10% of its maximum health every second while it is near the fog." },
-    { 0, "Mist-Forgotten Horror", nil, "Summoned from the mists. It afflicts players with Writhing Agony.", 0, 257495 },
+    { 1315307, "Beseech the Mists", nil, "About 30 seconds into the fight and every 45 seconds after, summons a Mist-Forgotten Horror somewhere within 50 yards. It pulses Writhing Agony on the raid until it dies. Send a separate group to kill it." },
+    { 1289927, "Renewing Fog", nil, "The Mist-Forgotten Horror heals for 10% of its maximum health every second while Old Gloomlurker is near. Keep the boss away from it." },
+    { 0, "Mist-Forgotten Horror", nil, "Summoned from the mists. It does not need to be tanked, and it afflicts the raid with Writhing Agony until it is killed.", 0, 257495 },
     { 1271868, "Writhing Agony", nil, "Conjures the power of mist, dealing Nature damage every 2 seconds.", 1 },
 }
 A.HyjalSummit["Gharalis the Abyssal"] = {
@@ -152,10 +153,10 @@ A.HyjalSummit["Kathris the Haunted"] = {
     { 1289433, "Shadow Vent", nil, "Shadow damage to players standing in it." },
 }
 A.HyjalSummit["Anara Chillwind"] = {
-    { 1271351, "Lunar Mark", nil, "Arcane damage every second until removed. When removed, it forms a collapsing star that damages and slows players inside it." },
+    { 1271351, "Lunar Mark", nil, "Marks 5 players with Arcane damage every second until removed. When removed, it forms a collapsing star that damages and slows players inside it." },
     { 1271352, "Umbral Mark", nil, "Shadow damage every 3 seconds until removed. When removed, it forms a black hole that pulls players toward its center." },
-    { 1293989, "Singularity", nil, "Creates a singularity at Anara that pulls in nearby players for 15 seconds. Anyone who falls into it is killed instantly." },
-    { 1286114, "Starfall", nil, "Stars fall at random players' locations, dealing heavy Arcane damage within 3 yards of each impact." },
+    { 1293989, "Singularity", nil, "Creates a singularity at Anara that pulls in nearby players for 15 seconds. Anyone who falls into it is killed instantly. Its damage can be resisted." },
+    { 1286114, "Starfall", nil, "Stars fall at random players' locations, dealing heavy Arcane damage within 3 yards of each impact. The damage can be resisted." },
     { 1288388, "Lunar Cascade", nil, "Three stars strike Anara's location, damaging all players and knocking them back." },
     { 1270650, "Lunar Fire", nil, "Arcane damage over time. When it expires, it damages everyone within 20 yards." },
     { 1270651, "Umbral Fire", nil, "Shadow damage over time. When it expires, it damages everyone within 20 yards." },

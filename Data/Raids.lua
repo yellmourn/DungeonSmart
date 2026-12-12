@@ -350,7 +350,17 @@ add {
             { "Sky-Shorn Bracers", E, nil, nil, nil, 278473 },
             { "Gorget of Remorse", E, nil, nil, nil, 278475 },
           } },
-        { name = "The Wild King", npc = 250079, display = 136172, desc = "Valdrus Blackthorne, the Wild King, has seized the powers of Hyjal's Wild Gods and leads the Blackthorne from the summit." },
+        { name = "The Wild King", npc = 250079, display = 136172, desc = "Valdrus Blackthorne, the Wild King, has seized the powers of Hyjal's Wild Gods and leads the Blackthorne from the summit.",
+          loot = {
+            { "Corrupted Chestguard of the Warden", E, nil, nil, nil, 279024 },
+            { "Corrupted Chestguard of the Sentinel", E, nil, nil, nil, 279025 },
+            { "Corrupted Chestguard of the Harbinger", E, nil, nil, nil, 279026 },
+            { "Wild God's Blessing", E, nil, nil, nil, 291869 },
+            { "Worldspine Maul", E, nil, nil, nil, 278427 },
+            { "Final Bloom Spaulders", E, nil, nil, nil, 278481 },
+            { "Mantle of Malignant Ascension", E, nil, nil, nil, 279482 },
+            { "Amalgamation Splitter", E, nil, nil, nil, 280207 },
+          } },
     },
 }
 

@@ -1,5 +1,19 @@
 # DungeonSmart Changelog
 
+## 1.60.1j
+
+### Added
+
+- Loot for The Wild King in Hyjal Summit, including the Corrupted Chestguard tier tokens.
+- Unnerving Mist for Old Gloomlurker.
+
+### Changed
+
+- Old Gloomlurker: Renewing Fog now correctly heals the Mist-Forgotten Horror, not the boss, and the
+  abilities and tips are updated from Method's guide.
+- Anara Chillwind: updated for today's changes. Lunar Mark now affects 5 players, and Singularity and
+  Starfall can be resisted.
+
 ## 1.60.1i
 
 ### Added

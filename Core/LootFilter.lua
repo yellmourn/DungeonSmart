@@ -200,6 +200,7 @@ local TOKENS = {
     [279028] = WARDEN, [279029] = SENTINEL, [279030] = HARBINGER, -- Corrupted Pauldrons
     [279031] = WARDEN, [279032] = SENTINEL, [279033] = HARBINGER, -- Corrupted Helm
     [279040] = WARDEN, [279041] = SENTINEL, [279042] = HARBINGER, -- Corrupted Boots
+    [279024] = WARDEN, [279025] = SENTINEL, [279026] = HARBINGER, -- Corrupted Chestguard
 }
 local TOKEN_WORDS = { Warden = WARDEN, Sentinel = SENTINEL, Harbinger = HARBINGER }
 
