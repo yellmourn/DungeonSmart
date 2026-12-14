@@ -1,5 +1,19 @@
 # DungeonSmart Changelog
 
+## 1.60.1k
+
+### Added
+
+- Missing raid loot for Sylvestris Dusksong, Gharalis the Abyssal, Kathris the Haunted and Anara Chillwind.
+
+### Changed
+
+- Sylvestris Dusksong and Anara Chillwind overviews are split into stages.
+- Gharalis the Abyssal: the fight now correctly ends when Kathris is brought down to 40% health.
+- Sylvestris Dusksong, Gharalis the Abyssal, Kathris the Haunted and Anara Chillwind have more accurate
+  abilities and tips, based on Method's guides.
+- Khalith the Dreadspinner, Amethrax and Elder Tangleclaw have ability timings from Deadly Boss Mods.
+
 ## 1.60.1j
 
 ### Added

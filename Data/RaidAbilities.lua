@@ -48,32 +48,32 @@ A.BarrowDeeps["Well of Sorrow"] = {
 A.BarrowDeeps["Khalith the Dreadspinner"] = {
     { 0, "Khalith the Dreadspinner", nil, "Fixates on players and chases them.", 0, 259902 },
     { 1308207, "Fixate", nil, "Khalith fixates on a random player for 20 seconds and chases them. If she reaches them, she casts Coiled Gallows. A new target is chosen about 1 second after each Fixate ends.", 1 },
-    { 1308194, "Coiled Gallows", nil, "Khalith encases the player she reaches in a cocoon that incapacitates them. Break them out quickly.", 1 },
+    { 1308194, "Coiled Gallows", nil, "After a 4-second cast, Khalith wraps the player she reaches in a web that incapacitates them. Kill the web to free them.", 1 },
     { 1311115, "Enrage", nil, "If Broodweaver Arrax dies first, Khalith enrages, gaining 500% attack speed.", 1 },
     { 0, "Broodweaver Arrax", nil, "Khalith's broodweaver. It attacks its target and poisons the raid.", 0, 271308 },
-    { 1292327, "Dreadful Pierce", nil, "Deals heavy Physical damage to the primary target.", 1 },
-    { 1292328, "Ruinous Blight", nil, "Inflicts Nature damage to all players and leaves a poison that deals Nature damage every 3 seconds. The poison can be dispelled.", 1 },
+    { 1292327, "Dreadful Pierce", nil, "A 2-second cast that deals heavy Physical damage to the tank, about every 13 to 17 seconds.", 1 },
+    { 1292328, "Ruinous Blight", nil, "Inflicts Nature damage to all players and leaves a poison that deals Nature damage every 3 seconds. Cast about every 25 seconds. The poison can be dispelled.", 1 },
     { 26662, "Berserk", nil, "If Khalith dies first, Arrax goes berserk, gaining 150% attack speed.", 1 },
 }
 
 A.BarrowDeeps["Amethrax"] = {
     { 1304518, "Amethyst Attunement", nil, "Amethrax draws in the small amethyst crystals around the room, forming a large Unstable Amethyst." },
     { 1305127, "Amethyst Expulsion", nil, "Small amethysts burst out of Amethrax and fill the room, forming a large Unstable Amethyst." },
-    { 1305867, "Geode Pulse", nil, "Cast twice in a row. An initial blast of Arcane damage to all players, followed by Arcane damage over 5 seconds." },
+    { 1305867, "Geode Pulse", nil, "Cast twice, about 12 seconds apart. An initial blast of Arcane damage to all players, followed by Arcane damage over 5 seconds." },
     { 1322304, "Crystal Breaker", nil, "A massive crystalline punch that deals heavy Physical damage in a cone, knocks back all targets struck and resets the tank's threat. Each hit adds Jagged Wounds, increasing damage taken from Crystal Breaker by 50% for 20 seconds." },
-    { 1306262, "Unstable Amethyst", nil, "Deals heavy Arcane damage every second to nearby players. Move the raid clockwise around the room to stay clear of each new one." },
+    { 1306262, "Unstable Amethyst", nil, "Forms about 4 seconds after each Amethyst Attunement and Amethyst Expulsion, dealing heavy Arcane damage every second to nearby players. Move the raid clockwise around the room to stay clear of each new one." },
 }
 
 A.BarrowDeeps["Elder Tangleclaw"] = {
-    { 1298801, "Summon Totem", nil, "Elder Tangleclaw summons 2 totems to assist him." },
-    { 1302131, "Chain Lightning", nil, "A bolt of lightning that leaps to nearby targets, hitting up to 5 players." },
+    { 1298801, "Summon Totem", nil, "About 14 seconds into the fight and every 43 to 52 seconds after, Elder Tangleclaw summons 2 or 3 totems." },
+    { 1302131, "Chain Lightning", nil, "A bolt of lightning that leaps to nearby targets, hitting up to 5 players. Cast about every 12 to 16 seconds." },
     { 1302496, "Totemic Resurgence", nil, "At 30% health, Elder Tangleclaw summons a totem of each missing element and fully heals all active totems." },
     { 0, "Earth Totem", nil, "Summons Earthen Rumblers until it is destroyed.", 0, 267484 },
     { 1299020, "Call of the Earth", nil, "Summons 4 Earthen Rumblers, then another every 5 seconds until the totem is destroyed. The Rumblers die with the totem.", 1 },
     { 0, "Fire Totem", nil, "Bursts into flame, damaging the whole raid.", 0, 267487 },
-    { 1298920, "Flame Nova", nil, "The totem bursts into flame, damaging all players. Each burst adds a stack of Kindling Flame, increasing the damage of Flame Nova by 20%.", 1 },
+    { 1298920, "Flame Nova", nil, "Every 3 seconds the totem bursts into flame, damaging all players. Each burst adds a stack of Kindling Flame, increasing the damage of Flame Nova by 20%.", 1 },
     { 0, "Water Totem", nil, "Traps a player in a damaging bubble.", 0, 267488 },
-    { 1301177, "Crushing Waters", nil, "Encases a player in a bubble of water that deals Nature damage until it is destroyed.", 1 },
+    { 1301177, "Crushing Waters", nil, "Encases a player in a bubble of water that deals Frost damage until it is destroyed. It can outlast the totem.", 1 },
     { 0, "Wind Totem", nil, "Speeds up Elder Tangleclaw's melee attacks.", 0, 267489 },
     { 1298962, "Furious Assault", nil, "Each of Elder Tangleclaw's melee attacks increases his attack speed by 10%. Destroying the totem resets the effect.", 1 },
 }
@@ -112,15 +112,15 @@ A.HyjalSummit["Time-Lost Battalion"] = {
 }
 A.HyjalSummit["Sylvestris Dusksong"] = {
     { 0, "Sylvestris Dusksong", nil, "Fires arrows at the raid from range.", 0, 257638 },
-    { 1272771, "Charged Shot", nil, "Heavy Physical damage to the current target.", 1 },
-    { 1272758, "Ricochet", nil, "An arrow that bounces between players, hitting up to 20 targets.", 1 },
-    { 1272606, "Rain of Arrows", nil, "Arrows rain down at the location of a random player every second.", 1 },
-    { 1272794, "Elune's Grace", nil, "Elune blesses Sylvestris, reducing all damage she takes by 99%.", 1 },
+    { 1272771, "Charged Shot", nil, "A 4-second cast that deals heavy Physical damage to the current target, knocks them back and wipes their threat. Cast about every 17 to 22 seconds.", 1 },
+    { 1272758, "Ricochet", nil, "An arrow that bounces between nearby players, hitting up to 20 targets. Stay spread.", 1 },
+    { 1272606, "Rain of Arrows", nil, "Arrows rain down at a random player's location for 20 seconds, dealing heavy Physical damage every second. Move out of it.", 1 },
+    { 1272794, "Elune's Grace", nil, "At 80% health Elune blesses Sylvestris, reducing all damage she takes by 99% until Stormwraith reaches 60% health.", 1 },
     { 0, "Stormwraith", nil, "Sylvestris' hippogryph. It leaps at players and curses them.", 0, 250071 },
     { 1272962, "Storm Leap", nil, "Leaps to a player, dealing Nature damage and slowing everyone within 10 yards by 30%.", 1 },
-    { 1272973, "Ruination", nil, "A powerful curse that deals heavy Shadow damage after 10 seconds.", 1 },
-    { 1307007, "Lightning Aura", nil, "Lightning strikes random nearby locations several times per second.", 1 },
-    { 1272982, "Rupture", nil, "Causes the target to bleed every second for 10 seconds.", 1 },
+    { 1272973, "Ruination", nil, "Curses 8 players about every 20 seconds. After 10 seconds it deals heavy Shadow damage that is usually fatal, so remove the curse right away.", 1 },
+    { 1307007, "Lightning Aura", nil, "Lightning crackles around Stormwraith, damaging players within 10 yards several times per second.", 1 },
+    { 1272982, "Rupture", nil, "Causes the tank to bleed every second for 10 seconds. Stacks; swap tanks every 2 or 3 stacks.", 1 },
 }
 A.HyjalSummit["Old Gloomlurker"] = {
     { 1271816, "Unnerving Mist", nil, "Shrouds all players in mist for the whole fight, so they cannot see anything 23 or more yards away. Mark the edges of the room to find the Horrors." },
@@ -132,11 +132,11 @@ A.HyjalSummit["Old Gloomlurker"] = {
     { 1271868, "Writhing Agony", nil, "Conjures the power of mist, dealing Nature damage every 2 seconds.", 1 },
 }
 A.HyjalSummit["Gharalis the Abyssal"] = {
-    { 1263086, "Boiling Scream", nil, "Damages all players within 60 yards and deals more damage every 2 seconds." },
-    { 1263129, "Vicious Bite", nil, "Heavy Physical damage to the current target, which bleeds every second for 20 seconds." },
-    { 1263726, "Rotting Spit", nil, "Spits a bolt of acid that damages players where it lands, then burns them with Nature damage." },
-    { 1298627, "Reeking Miasma", nil, "Afflicts 3 players for 5 to 8 seconds, slowing them by 30% and damaging them and nearby players every 1.5 seconds." },
-    { 1287664, "Unstable Possession", nil, "At about 1% health Gharalis becomes untargetable and the banshee Kathris comes out. Killing her sends her back into Gharalis, reviving him at full health." },
+    { 1263086, "Boiling Scream", nil, "Damages all players within 60 yards and deals more damage every 2 seconds for 30 seconds. It cannot be dispelled." },
+    { 1263129, "Vicious Bite", nil, "Heavy Physical damage to the current target, which bleeds every second for 20 seconds. Cast about every 20 seconds; swap tanks after each one." },
+    { 1263726, "Rotting Spit", nil, "Spits three slow globs of acid at players. They deal Shadow damage where they land and leave pools of acid that deal Nature damage every second." },
+    { 1298627, "Reeking Miasma", nil, "Afflicts 3 players for 5 to 8 seconds, slowing them by 30% and damaging them and nearby players every 1.5 seconds. Step into the water around the arena to remove it, unless the water is boiling." },
+    { 1287664, "Unstable Possession", nil, "If Kathris is not brought down to 40% health in time, she re-enters Gharalis and revives him at full health. He deals 5% more damage and takes 20% more." },
     { 1328846, "Boiling Water", nil, "The water boils, dealing heavy damage every 0.5 seconds to anyone inside it." },
     { 0, "Kathris", nil, "The spirit of the banshee Kathris, who stuns the raid with Piercing Wail.", 0, 254472 },
     { 1287735, "Piercing Wail", nil, "Stuns all players for 8 seconds.", 1 },
@@ -144,22 +144,22 @@ A.HyjalSummit["Gharalis the Abyssal"] = {
 A.HyjalSummit["Kathris the Haunted"] = {
     { 1269404, "Shrouding Bolt", nil, "Heavy Shadow damage that increases the damage taken from Shrouding Bolt by 100% per stack for 25 seconds." },
     { 1270498, "Soul Tether", nil, "At about 30%, 20% and 10% health Kathris channels Soul Tether for 30 seconds, placing Soul Rip on 5, then 8, then 10 players." },
-    { 1270427, "Malady", nil, "Fragmented Souls left alive cast Malady, stacking Shadow damage on the whole raid. Kill them quickly." },
-    { 1269555, "Soul Rip", nil, "Soul Rip lasts 5 seconds. When it ends, a Fragmented Soul spawns from each player who had it." },
-    { 1289435, "Tortured Mind", nil, "Ghostly whispers tear at the mind." },
-    { 1270187, "Soul Vigor", nil, "Each stack increases Kathris' Shadow damage by 2%." },
-    { 1269546, "Shriek", nil, "Shadow damage to all players that interrupts spellcasting for 6 seconds." },
-    { 1269872, "Haunt", nil, "Haunts nearby players, inflicting Shadow damage." },
+    { 1270427, "Malady", nil, "Fragmented Souls that reach Kathris cast Malady, stacking Shadow damage on the whole raid. They can be stunned but not slowed, so stun and kill them quickly." },
+    { 1269555, "Soul Rip", nil, "Soul Rip lasts 5 seconds and damages the player and those near them. When it ends, it leaves a shadowy pool and a Fragmented Soul that moves toward Kathris. Spawn the souls far from her and close together." },
+    { 1289435, "Tortured Mind", nil, "Curses 7 players. If the curse is not removed within 12 seconds, they are mind controlled." },
+    { 1270187, "Soul Vigor", nil, "Each Fragmented Soul that spawns increases Kathris' Shadow damage by 2% for the rest of the fight." },
+    { 1269546, "Shriek", nil, "A 2-second cast that deals Shadow damage to all players and silences them for 6 seconds. Interrupt it." },
+    { 1269872, "Haunt", nil, "After a short cast, Kathris channels Shadow damage on the raid. Heal through it." },
     { 1289433, "Shadow Vent", nil, "Shadow damage to players standing in it." },
 }
 A.HyjalSummit["Anara Chillwind"] = {
-    { 1271351, "Lunar Mark", nil, "Marks 5 players with Arcane damage every second until removed. When removed, it forms a collapsing star that damages and slows players inside it." },
-    { 1271352, "Umbral Mark", nil, "Shadow damage every 3 seconds until removed. When removed, it forms a black hole that pulls players toward its center." },
-    { 1293989, "Singularity", nil, "Creates a singularity at Anara that pulls in nearby players for 15 seconds. Anyone who falls into it is killed instantly. Its damage can be resisted." },
-    { 1286114, "Starfall", nil, "Stars fall at random players' locations, dealing heavy Arcane damage within 3 yards of each impact. The damage can be resisted." },
-    { 1288388, "Lunar Cascade", nil, "Three stars strike Anara's location, damaging all players and knocking them back." },
-    { 1270650, "Lunar Fire", nil, "Arcane damage over time. When it expires, it damages everyone within 20 yards." },
-    { 1270651, "Umbral Fire", nil, "Shadow damage over time. When it expires, it damages everyone within 20 yards." },
+    { 1271351, "Lunar Mark", nil, "Marks 5 players about every 15 to 20 seconds with a Magic effect that deals Arcane damage every second until dispelled. When dispelled, it leaves a collapsing star that damages and slows players inside it, so move away from the raid first." },
+    { 1271352, "Umbral Mark", nil, "Marks players about every 15 to 20 seconds with a Magic effect that deals Shadow damage until dispelled. When dispelled, it forms a black hole that pulls in nearby players and swallows nearby collapsing stars." },
+    { 1293989, "Singularity", nil, "About 2 minutes 30 seconds into the fight, Anara creates a singularity that deals Shadow damage and pulls players in for 15 seconds. Anyone who falls into it is killed instantly. Its damage can be resisted." },
+    { 1286114, "Starfall", nil, "A couple of seconds after the cast ends, stars strike where players were standing, dealing heavy Arcane damage within 3 yards. Take a few steps after the cast. The damage can be resisted." },
+    { 1288388, "Lunar Cascade", nil, "At about 50% health Anara moves to the center and sends out three waves of Arcane damage that knock players back. Standing under the bridge blocks it." },
+    { 1270650, "Lunar Fire", nil, "A Magic effect on the tank that deals Arcane damage every 4 seconds. When it is dispelled or expires, it damages everyone within 20 yards, so swap tanks and get dispelled away from the raid." },
+    { 1270651, "Umbral Fire", nil, "A Magic effect on the tank that deals Shadow damage every 4 seconds. When it is dispelled or expires, it damages everyone within 20 yards, so swap tanks and get dispelled away from the raid." },
     { 1271632, "Astral Bulwark", nil, "Absorbs damage, draining mana instead." },
 }
 A.HyjalSummit["Elder Minderel"] = {

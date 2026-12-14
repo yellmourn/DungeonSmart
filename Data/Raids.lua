@@ -239,6 +239,10 @@ add {
             { "Aerieguard Breastplate", E, nil, nil, nil, 278296 },
             { "Nighthunt Signet", E, nil, nil, nil, 278547 },
             { "Featherstorm Longbow", E, nil, nil, nil, 278219 },
+            { "Skywarden Pendant", E, nil, nil, nil, 278298 },
+            { "Thundercrest Pauldrons", E, nil, nil, nil, 278297 },
+            { "Great-Horn Gauntlets", E, nil, nil, nil, 278537 },
+            { "Summitrider Footpads", E, nil, nil, nil, 278274 },
           } },
         { name = "Old Gloomlurker", npc = 250070, display = 140148, desc = "Old Gloomlurker haunts the misty hollows of Hyjal, calling forgotten horrors out of the fog.",
           loot = {
@@ -277,6 +281,11 @@ add {
             { "Halberd of Regret", E, nil, nil, nil, 278228 },
             { "Helm of the Empty Vessel", E, nil, nil, nil, 278432 },
             { "Leggings of Borrowed Flesh", E, nil, nil, nil, 278436 },
+            { "Dreamless Sky Epaulets", E, nil, nil, nil, 278441 },
+            { "Rothide Handguards", E, nil, nil, nil, 278430 },
+            { "Soulwake Gauntlets", E, nil, nil, nil, 278438 },
+            { "Loop of Lingering Echoes", E, nil, nil, nil, 278433 },
+            { "Totem of The Undergrove", E, nil, nil, nil, 278440 },
           } },
         { name = "Kathris the Haunted", npc = 250077, display = 136184, desc = "Kathris the Haunted is a tormented banshee bound to the summit, tearing at the souls and minds of the living.",
           loot = {
@@ -289,6 +298,8 @@ add {
             { "Vambraces of Bound Spirit", E, nil, nil, nil, 278445 },
             { "Legplates of Mourning", E, nil, nil, nil, 278474 },
             { "Phantomspeaker Mask", E, nil, nil, nil, 278450 },
+            { "Shackles of Lost Sisters", E, nil, nil, nil, 278505 },
+            { "Shriekstep Slippers", E, nil, nil, nil, 278463 },
           } },
         { name = "Anara Chillwind", npc = 249787, display = 136065, desc = "Anara Chillwind, the Priestess of the Eclipse, wields both the light and the shadow of Elune.",
           loot = {
@@ -306,6 +317,9 @@ add {
             { "Robe of Veiled Stars", E, nil, nil, nil, 278299 },
             { "Ring of Last Light", E, nil, nil, nil, 278311 },
             { "Moon Guard Warhelm", E, nil, nil, nil, 278524 },
+            { "Oath of Elune", E, nil, nil, nil, 278538 },
+            { "Convergence Plate", E, nil, nil, nil, 278500 },
+            { "Moonsplitter Cord", E, nil, nil, nil, 278308 },
           } },
         { name = "Elder Minderel", npc = 253861, display = 138023, desc = "Elder Minderel defends the Restoration of Ala'ro alongside the Blackthorne druids and huntresses.",
           loot = {
