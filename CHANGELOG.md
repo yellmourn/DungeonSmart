@@ -1,5 +1,16 @@
 # DungeonSmart Changelog
 
+## 1.60.1l
+
+### Added
+
+- Missing raid loot for Elder Minderel and Tracker Stillwind.
+
+### Changed
+
+- Elder Minderel and Tracker Stillwind overviews are split into stages, with more accurate abilities and
+  tips based on Method's guides.
+
 ## 1.60.1k
 
 ### Added
