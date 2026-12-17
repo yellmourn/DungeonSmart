@@ -27,7 +27,7 @@ local HORDE = UnitFactionGroup and UnitFactionGroup("player") == "Horde"
 
 local function soon(name, raid, final)
     return name .. (final and " is the final boss of " or " is one of the bosses of ") .. raid
-        .. ". Abilities, loot and strategy will be added once the raid opens on December 9."
+        .. ". Abilities, loot and strategy will be added once more is known about this encounter."
 end
 
 add {
@@ -97,6 +97,10 @@ add {
               { "Ravus", 259905, 105317 },
               { "Darlissa", 259906, 2834 },
           },
+          loot = {
+            { "Darlissa's Embrace", E, nil, nil, nil, 278964, "Darlissa" },
+            { "Waistguard of Hidden Splendor", E, nil, nil, nil, 278916, "Darlissa" },
+          },
         },
         { name = "Elder Tangleclaw", npc = 259904, display = 145087, desc = "Elder Tangleclaw is an ancient shaman of the Barrow Deeps who calls on the elements through his totems.",
           loot = {
@@ -126,8 +130,19 @@ add {
             { "Sorrow's Reflection", E, nil, nil, nil, 278667 },
             { "Corrupted Sorrowful Shard", R, nil, nil, nil, 277178 },
           } },
-        { name = "Del'lynar Songwood", npc = 259911, display = 142070, desc = soon("Del'lynar Songwood", "the Barrow Deeps") },
-        { name = "Sonya Darkhallow", npc = 259912, display = 142071, desc = soon("Sonya Darkhallow", "the Barrow Deeps", true) },
+        { name = "Del'lynar Songwood", npc = 259911, display = 142070, desc = soon("Del'lynar Songwood", "the Barrow Deeps"),
+          loot = {
+            { "Songwood Grasps", E, nil, nil, nil, 278941 },
+          } },
+        { name = "Umbrinoth", npc = 259913, display = 144614, desc = soon("Umbrinoth", "the Barrow Deeps"),
+          loot = {
+            { "Umbrinoth's Heart", E, nil, nil, nil, 278913 },
+          } },
+        { name = "Sonya Darkhallow", npc = 259912, display = 142071, desc = soon("Sonya Darkhallow", "the Barrow Deeps", true),
+          loot = {
+            { "Sonya's Darkened Glaive", E, nil, nil, nil, 269027 },
+            { "Signet of Darkhallow", E, nil, nil, nil, 278981 },
+          } },
     },
 }
 
@@ -367,6 +382,16 @@ add {
             { "Leggings of Ancient Council", E, nil, nil, nil, 278443 },
             { "Rootbinder's Boots", E, nil, nil, nil, 278456 },
             { "Nightsaber Leggings", E, nil, nil, nil, 279488 },
+            { "Starsong Circlet", E, nil, nil, nil, 278457 },
+            { "Vanguard Greathelm", E, nil, nil, nil, 279490 },
+            { "Bracers of Natural Order", E, nil, nil, nil, 278458 },
+            { "Gloves of Flourishing Grace", E, nil, nil, nil, 278407 },
+            { "Chaps of Faded Reverie", E, nil, nil, nil, 278408 },
+            { "Footwraps of Serenity", E, nil, nil, nil, 278455 },
+            { "Ashleaf Treads", E, nil, nil, nil, 278409 },
+            { "Ring of Root and Star", E, nil, nil, nil, 278506 },
+            { "Astralthorn Dagger", E, nil, nil, nil, 278454 },
+            { "Sacred Glade Talwar", E, nil, nil, nil, 278447 },
           } },
         { name = "Nythus the Dreambound", npc = 250078, display = 137726, desc = "Nythus the Dreambound is a druid lost between the Emerald Dream and the waking world.",
           loot = {
@@ -376,6 +401,12 @@ add {
             { "Gloves of Bitter Service", E, nil, nil, nil, 278464 },
             { "Sky-Shorn Bracers", E, nil, nil, nil, 278473 },
             { "Gorget of Remorse", E, nil, nil, nil, 278475 },
+            { "Dreamless Sky Epaulets", E, nil, nil, nil, 278441 },
+            { "Dream Prison Shackles", E, nil, nil, nil, 278507 },
+            { "Lucid Slumber Leggings", E, nil, nil, nil, 278448 },
+            { "Band of the Bound Wyrm", E, nil, nil, nil, 278395 },
+            { "Secare'alas, Edge of Shattering Skies", E, nil, nil, nil, 278461 },
+            { "Twisted Bough of the World Tree", E, nil, nil, nil, 266151 },
           } },
         { name = "The Wild King", npc = 250079, display = 136172, desc = "Valdrus Blackthorne, the Wild King, has seized the powers of Hyjal's Wild Gods and leads the Blackthorne from the summit.",
           loot = {

@@ -1,5 +1,19 @@
 # DungeonSmart Changelog
 
+## 1.60.1m
+
+### Added
+
+- Umbrinoth, a newly found boss in The Barrow Deeps.
+- First loot for Ravus and Darlissa, Del'lynar Songwood, Umbrinoth and Sonya Darkhallow.
+- Missing raid loot for Council of Thorns and Nythus the Dreambound.
+
+### Changed
+
+- Council of Thorns and Nythus the Dreambound have more accurate abilities and tips, based on Method's
+  guides.
+- Bosses without full details no longer mention the December 9 opening date.
+
 ## 1.60.1l
 
 ### Added
