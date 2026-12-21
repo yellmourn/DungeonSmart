@@ -1,5 +1,20 @@
 # DungeonSmart Changelog
 
+## 1.60.1n
+
+### Added
+
+- Full journal entries for Ravus and Darlissa, Del'lynar Songwood and Sonya Darkhallow, based on Method's
+  guides and Deadly Boss Mods.
+- The full loot table for The Wild King, with drop chances, and more loot for Ravus, Darlissa and
+  Umbrinoth.
+
+### Changed
+
+- The Wild King's overview, tips and abilities are split into his two phases, based on Method's guide.
+- Raid abilities and tips reflect the December 16 hotfixes for The Barrow Deeps and Hyjal Summit.
+- The Well of Sorrow now enrages after 5 minutes.
+
 ## 1.60.1m
 
 ### Added
