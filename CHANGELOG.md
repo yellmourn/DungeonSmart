@@ -1,5 +1,18 @@
 # DungeonSmart Changelog
 
+## 1.60.1o
+
+### Added
+
+- A full journal entry for Umbrinoth, with his portrait and full loot, based on Method's guide.
+
+### Changed
+
+- Sonya Darkhallow's description now explains that resurrecting her unlocks Umbrinoth.
+- The Wild King's rare mount is now named Mossmane Groverunner.
+- Updated drop chances for The Wild King, Ravus and Darlissa.
+- Elder Minderel's journal notes that healing Ala'ro starts the encounter.
+
 ## 1.60.1n
 
 ### Added

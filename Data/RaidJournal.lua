@@ -123,6 +123,16 @@ J.BarrowDeeps["Well of Sorrow"] = {
 }
 
 local LK = {
+    UMB_SLASH = link(1295687, "Infernal Slash"),
+    UMB_RAIN = link(1295719, "Rain of Chaos"),
+    UMB_DOOM = link(1295704, "Mark of Doom"),
+    UMB_CHAOS = link(1295767, "Mark of Chaos"),
+    UMB_TCHAOS = link(1295809, "Mark of Chaos"),
+    UMB_TEAR = link(1295984, "Nether Tear"),
+    UMB_PHASEX = link(1296425, "Phase Explosion"),
+    UMB_INFUSION = link(1296695, "Fel Infusion"),
+    UMB_MIGHT = link(1295981, "Might of the Legion"),
+    UMB_CAVEIN = link(1295983, "Cave In"),
     WKASSIM = link(1269048, "Assimilation"),
     WKMALIG = link(1269624, "Malignancy"),
     WKSCREECH = link(1269585, "Dreadful Screech"),
@@ -349,6 +359,32 @@ J.BarrowDeeps["Sonya Darkhallow"] = {
         { 2, "Shadow Sphere", "While the Avatar lives, unkillable Spirits of Vengeance fire orbs of Shadow damage that grow stronger over time.", 2, 0, 1292604, nil, nil },
     },
 }
+J.BarrowDeeps["Umbrinoth"] = {
+    overview = "Umbrinoth is a race against his Berserk at 8 minutes 30 seconds and a heavy healing check. He hits the raid with " .. LK.UMB_SLASH .. " and " .. LK.UMB_RAIN .. ", and every 40 seconds casts " .. LK.UMB_DOOM .. " and two " .. LK.UMB_CHAOS .. " at once. At 80%, 60%, 40% and 20% health " .. LK.UMB_TEAR .. " opens a portal: first Fel Imps, then an Enraged Felguard, then Felhunters that channel " .. LK.UMB_INFUSION .. " on him, and at 20% all three at once while " .. LK.UMB_MIGHT .. " speeds up his attacks.",
+    roles = {
+        tank = { "Stay closest to Umbrinoth to take " .. LK.UMB_DOOM .. ", and move a short way from the raid before it is dispelled. Keep moving with your " .. LK.UMB_TCHAOS .. " so its Legion Flame stays away from the raid.", "Aim " .. LK.UMB_SLASH .. " at the raid so everyone shares the damage. Pick up the Fel Imps and Felhunters as soon as they spawn, and use defensive cooldowns before " .. LK.UMB_CAVEIN .. "." },
+        healer = { "Top the raid up before " .. LK.UMB_SLASH .. " and " .. LK.UMB_RAIN .. ", and the tank before " .. LK.UMB_CAVEIN .. " finishes casting.", "Dispel " .. LK.UMB_DOOM .. " only once its target is away from the raid. Save healing cooldowns for 20% health, when all three portals open." },
+        dps = { "Loosely stack with the raid to share " .. LK.UMB_SLASH .. ". If you get the random " .. LK.UMB_CHAOS .. ", move to a corner or the south edge of the room so its Infernal stays out of the way.", "Interrupt " .. LK.UMB_PHASEX .. " or move away. A ranged player kites the Enraged Felguard while everyone slows, stuns and kills it. Stun the Felhunters at 40% and 20% to break " .. LK.UMB_INFUSION .. ".", "From 20% health, focus Umbrinoth to kill him before his Berserk at 8 minutes 30 seconds." },
+    },
+    overviewTree = {
+        { 1, "Umbrinoth", "Umbrinoth is a demon of the Burning Legion hidden in the Barrow Deeps, and its hardest encounter. He appears when Sonya Darkhallow is resurrected after her defeat.", 0, 0, nil, nil, 144614 },
+        { 2, "Infernal Slash", "About every 20 seconds Umbrinoth slashes a 100-yard cone in front of him. The damage is split between everyone hit, and they take 50% more damage from Infernal Slash for 20 seconds.", 1, 1, 1295687, nil, nil },
+        { 2, "Rain of Chaos", "Fel fire rains from the ceiling, dealing heavy damage to all players every half second for 6 seconds.", 1, 4, 1295719, nil, nil },
+        { 2, "Mark of Doom", "About 15 seconds into the fight and every 40 seconds after, a 10-second curse on the player closest to Umbrinoth. It kills them when it expires; if it is dispelled, it deals heavy damage to everyone within 3 yards.", 1, 16, 1295704, nil, nil },
+        { 2, "Mark of Chaos", "Cast together with Mark of Doom. The tank leaves a pool of Legion Flame every second for 10 seconds.", 1, 1, 1295809, nil, nil },
+        { 2, "Mark of Chaos", "Cast together with Mark of Doom on a random player for 10 seconds. When it ends or is dispelled, an Infernal appears on them and casts Hellfire on everyone within 10 yards for the rest of the fight.", 1, 2, 1295767, nil, nil },
+        { 2, "Cave In", "A 4-second cast that stuns all players for 2 seconds.", 1, 4, 1295983, nil, nil },
+        { 2, "Berserk", "After 8 minutes 30 seconds Umbrinoth's attack speed increases by 150% and his attacks hit much harder.", 1, 16, 1289125, nil, nil },
+        { 0, "Nether Tears", "At 80%, 60%, 40% and 20% health Umbrinoth casts Nether Tear, opening a portal that brings in more demons.", 0, 0, nil, nil, nil },
+        { 2, "Nether Tear", "At 80% two waves of six Fel Imps arrive, at 60% an Enraged Felguard, and at 40% four Felhunters. At 20% all three portals open again at once.", 1, 0, 1295984, nil, nil },
+        { 1, "Fel Imp", "Imps that cast Fel Blast at their target. When low on health they teleport and cast Phase Explosion.", 1, 0, nil, nil, nil },
+        { 2, "Phase Explosion", "A 1.5-second cast that can be interrupted, dealing heavy damage to players within 10 yards.", 2, 16, 1296425, nil, nil },
+        { 1, "Enraged Felguard", "Hits very hard in melee. It is stunned for 3 seconds when it appears and can be slowed and stunned. A ranged player should kite it while the raid kills it.", 1, 16, nil, nil, nil },
+        { 1, "Felhunter", "Four Felhunters that channel Fel Infusion on Umbrinoth.", 1, 0, nil, nil, nil },
+        { 2, "Fel Infusion", "Each channel reduces the damage Umbrinoth takes by 15% and heals him periodically. Stun the Felhunters to break it.", 2, 18, 1296695, nil, nil },
+        { 2, "Might of the Legion", "At 20% health Umbrinoth's attack speed increases by 15% for the rest of the fight.", 1, 1, 1295981, nil, nil },
+    },
+}
 J.HyjalSummit = J.HyjalSummit or {}
 J.HyjalSummit["Bandalar"] = {
     overview = "Bandalar cleaves the area in front of him with " .. LK.SLASH .. " and primes players with " .. LK.WRATH .. ", which explodes on them and nearby allies after 5 seconds. He also roots players with " .. LK.ROOTS .. " and calls Treants with " .. LK.FONB .. ". His " .. LK.THORNS .. " damages everyone who attacks him in melee.",
@@ -531,7 +567,7 @@ J.HyjalSummit["Elder Minderel"] = {
         dps = { "Use Fire damage while Elder Minderel is frozen by " .. LK.CRYSTALLIZE .. ".", "Kill adds in this order: Druid of the Claw (slow and stun it, as it kills whoever it reaches), Druid of the Talon, then Blackthorne Sentinel." },
     },
     overviewTree = {
-        { 0, "Stage One: The Restoration of Ala'ro", "Heal Ala'ro to full health while fighting the two Huntresses and waves of Blackthorne druids. When Ala'ro is freed, he shatters Elder Minderel's shield.", 0, 0, nil, nil, nil },
+        { 0, "Stage One: The Restoration of Ala'ro", "Healing Ala'ro starts the encounter. Heal Ala'ro to full health while fighting the two Huntresses and waves of Blackthorne druids. When Ala'ro is freed, he shatters Elder Minderel's shield.", 0, 0, nil, nil, nil },
         { 1, "Huntress Sylandris", "Throws glaives and burns players with Lucent Beam.", 1, 0, nil, nil, nil },
         { 2, "Lunar Rage", "At 50% health a Huntress deals heavy Arcane damage to everyone within 12 yards, then more every second for 15 seconds. Move away from her.", 2, 1, 1306794, nil, nil },
         { 2, "Glaive", "A glaive that bounces to 2 nearby players.", 2, 0, 1288471, nil, nil },

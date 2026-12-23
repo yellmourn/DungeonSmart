@@ -143,6 +143,7 @@ EJ.portraits[259906] = P .. "259906"
 EJ.portraits[259907] = P .. "259907"
 EJ.portraits[259911] = P .. "259911"
 EJ.portraits[259912] = P .. "259912"
+EJ.portraits[259913] = P .. "259913"
 EJ.portraits[261790] = P .. "261790"
 EJ.portraits[271308] = P .. "271308"
 
